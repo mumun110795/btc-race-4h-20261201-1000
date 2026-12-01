@@ -2,7 +2,7 @@
 
 [![Competition](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 [![Rank](https://make.fun/badge/btc-race-4h-20261201-1000/mumun110795/btc-race-4h-20261201-1000/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![Reward](https://make.fun/badge/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Reward](https://make.fun/badge/btc-race-4h-20261201-1000/mumun110795/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 
 ## About this entry
 
